@@ -1,0 +1,38 @@
+# Files that live in the repo but are never served by the website.
+# Every push stores a full copy of the deploy on Vercel (Hobby cap: 10 GB),
+# so anything listed here stops costing storage on every deployment.
+
+CLAUDE.md
+
+# Photos no page references. Listed by name so any NEW photo still deploys by default.
+photos/.DS_Store
+photos/A7400511.JPG
+photos/A7401114.JPG
+photos/A7401169.JPG
+photos/A7401395.JPG
+photos/A7401523.JPG
+photos/A7402946.JPG
+photos/A7404266.JPG
+photos/A7404633.JPG
+photos/A7404651.JPG
+photos/A7404727.JPG
+photos/A7404764.JPG
+photos/A7405019.JPG
+photos/A7406698.JPG
+photos/A7407279.JPG
+photos/A7407280.JPG
+photos/A7408297.JPG
+photos/A7408535.jpg
+photos/A7409330.JPG
+photos/A7409659.JPG
+photos/DJI_20241019075505_0049_D.mov
+photos/IMG_1252.jpeg
+photos/IMG_1271.jpeg
+photos/IMG_3052.JPG
+photos/ad-creative-final.jpg
+photos/ad-creative-movie-theater-cinematic-v1.png
+photos/ad-creative-movie-theater-cinematic-v2-with-overlay.jpg
+photos/ad-creative-wife-movie-theater-v2.jpg
+photos/ad-creative-wife-movie-theater-v3.jpg
+photos/logo-banner.svg
+photos/otl_storefront-4.jpg
