@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "src": "^/(?!favicon\\.svg$|back-soon\\.html$).*",
+      "dest": "/back-soon.html",
+      "headers": { "X-Robots-Tag": "noindex" }
+    }
+  ]
+}
